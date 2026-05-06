@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Tourism Platform — Make it SAFE</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <img
+            src="uploads/fly-logo.svg"
+            alt="Medical Tourism Platform"
+            class="nav-logo-img"
+          />
+          <div>
+            <div class="nav-logo-text">Medical Tourism</div>
+            <div class="nav-logo-sub">Platform</div>
+          </div>
+        </a>
+        <div class="nav-links">
+          <a href="about.html">About</a>
+          <a href="#clinics">Clinics</a>
+          <a href="#doctors">Doctors</a>
+          <a href="bespoke.html">Bespoke Selection</a>
+          <a href="#contact" class="nav-cta">Enquire</a>
+        </div>
+        <div class="nav-hamburger" onclick="openMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="mobile-close" onclick="closeMenu()">
+        <svg viewBox="0 0 24 24" fill="none">
+          <line
+            x1="18"
+            y1="6"
+            x2="6"
+            y2="18"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <line
+            x1="6"
+            y1="6"
+            x2="18"
+            y2="18"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </button>
+      <a href="about.html" onclick="closeMenu()">About</a>
+      <a href="#clinics" onclick="closeMenu()">Clinics</a>
+      <a href="#doctors" onclick="closeMenu()">Doctors</a>
+      <a href="bespoke.html" onclick="closeMenu()">Bespoke Selection</a>
+      <a href="#contact" onclick="closeMenu()">Enquire Now</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">Official partner of WhatClinicSafe.com</div>
+          <h1 class="hero-title">Medical Tourism<br />Make it <em>SAFE</em></h1>
+          <p class="hero-subtitle">
+            Access verified, accredited medical care worldwide — guided by
+            expert coordinators and AI-supported decision tools. Your safety is
+            our only priority.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
+                />
+              </svg>
+              Get Free Consultation
+            </a>
+            <a href="about.html" class="btn-secondary">
+              Learn how it works
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-num">500+</div>
+              <div class="hero-stat-label">Verified Clinics</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">40+</div>
+              <div class="hero-stat-label">Countries</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">6</div>
+              <div class="hero-stat-label">Languages</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">98%</div>
+              <div class="hero-stat-label">Patient Satisfaction</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <!-- Clinic Verification card -->
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div class="hero-card-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path
+                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="hero-card-title">Clinic Verification</div>
+                <div class="hero-card-sub">Safety check in progress</div>
+              </div>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-labels">
+              <span>Safety Score</span><span>78 / 100</span>
+            </div>
+          </div>
+          <!-- Top Clinics card -->
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div class="hero-card-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path
+                    d="M3 21h18M9 8h1M9 12h1M9 16h1M14 8h1M14 12h1M14 16h1M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="hero-card-title">Top Clinics Near You</div>
+                <div class="hero-card-sub">Poland · Hungary · Turkey</div>
+              </div>
+            </div>
+            <div class="clinic-list" id="clinicList">
+              <div class="clinic-item" id="clinic-0">
+                <div class="clinic-dot" id="dot-0"></div>
+                <span class="clinic-name">Medicover Warsaw</span>
+                <span class="clinic-badge" id="badge-0"></span>
+              </div>
+              <div class="clinic-item" id="clinic-1">
+                <div class="clinic-dot" id="dot-1"></div>
+                <span class="clinic-name">Duna Medical Budapest</span>
+                <span class="clinic-badge" id="badge-1"></span>
+              </div>
+              <div class="clinic-item" id="clinic-2">
+                <div class="clinic-dot" id="dot-2"></div>
+                <span class="clinic-name">Acibadem Istanbul</span>
+                <span class="clinic-badge" id="badge-2"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section why-bg" id="why">
+      <div class="section-inner">
+        <div class="why-grid">
+          <div class="reveal-left">
+            <div class="section-label">Why Choose Us</div>
+            <h2 class="section-title">
+              Safer Medical Treatment —<br />In the UK or Abroad
+            </h2>
+            <p class="section-subtitle">
+              We combine independent clinic verification, professional medical
+              coordination, and AI-supported decision tools to help you make
+              informed, confident healthcare choices.
+            </p>
+            <div style="margin-top: 32px">
+              <a href="about.html" class="btn-navy">
+                Learn More
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="features-grid reveal-right">
+            <div class="feature-card delay-1">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3L4 7v5c0 5.25 3.5 10.15 8 11.35C16.5 22.15 20 17.25 20 12V7l-8-4z"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </div>
+              <div class="feature-title">Clinic Verification</div>
+              <div class="feature-desc">
+                Every clinic is independently reviewed for accreditation, safety
+                standards, and patient outcomes.
+              </div>
+            </div>
+            <div class="feature-card delay-2">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="9" y1="13" x2="15" y2="13"/>
+                  <line x1="9" y1="17" x2="13" y2="17"/>
+                </svg>
+              </div>
+              <div class="feature-title">Insurance &amp; Legal</div>
+              <div class="feature-desc">
+                Full insurance coverage advice and legal protection throughout
+                your treatment journey.
+              </div>
+            </div>
+            <div class="feature-card delay-3">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="9" height="13" rx="1.5"/>
+                  <rect x="13" y="4" width="9" height="16" rx="1.5"/>
+                  <line x1="6.5" y1="11" x2="6.5" y2="15"/>
+                  <line x1="17.5" y1="8" x2="17.5" y2="15"/>
+                </svg>
+              </div>
+              <div class="feature-title">Compare Clinics</div>
+              <div class="feature-desc">
+                Side-by-side comparison of clinics, doctors, prices, and patient
+                reviews — all verified.
+              </div>
+            </div>
+            <div class="feature-card delay-4">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+              <div class="feature-title">End-to-End Care</div>
+              <div class="feature-desc">
+                From first enquiry to recovery planning — we coordinate every
+                step of your medical journey.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="how">
+      <div class="section-inner">
+        <div
+          style="text-align: center; max-width: 580px; margin: 0 auto"
+          class="reveal"
+        >
+          <div class="section-label">How It Works</div>
+          <h2 class="section-title">Your Journey, Step by Step</h2>
+          <p class="section-subtitle">
+            A structured, guided pathway from your first question to full
+            recovery.
+          </p>
+        </div>
+        <div class="process-steps">
+          <div class="step-card reveal delay-1">
+            <div class="step-num">01</div>
+            <div class="step-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"
+                />
+              </svg>
+            </div>
+            <div class="step-title">Initial Consultation</div>
+            <div class="step-desc">
+              Tell us about your condition and treatment goals. Our coordinators
+              assess your needs confidentially.
+            </div>
+          </div>
+          <div class="step-card reveal delay-2">
+            <div class="step-num">02</div>
+            <div class="step-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"
+                />
+                <path
+                  d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"
+                />
+              </svg>
+            </div>
+            <div class="step-title">Clinic Matching</div>
+            <div class="step-desc">
+              We match you with 2–3 verified clinics that best fit your medical
+              profile, budget, and preferences.
+            </div>
+          </div>
+          <div class="step-card reveal delay-3">
+            <div class="step-num">03</div>
+            <div class="step-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <div class="step-title">Treatment Planning</div>
+            <div class="step-desc">
+              We handle scheduling, travel logistics, insurance, and all medical
+              documentation on your behalf.
+            </div>
+          </div>
+          <div class="step-card reveal delay-4">
+            <div class="step-num">04</div>
+            <div class="step-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <div class="step-title">Treatment &amp; Aftercare</div>
+            <div class="step-desc">
+              Full support during your treatment and comprehensive aftercare
+              coordination for your recovery.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews-bg" id="reviews">
+      <div class="section-inner">
+        <div
+          style="text-align: center; max-width: 560px; margin: 0 auto"
+          class="reveal"
+        >
+          <div class="section-label" style="justify-content: center">
+            Patient Stories
+          </div>
+          <h2 class="section-title">Real People, Real Results</h2>
+          <p class="section-subtitle">
+            Trusted by patients from across the UK and Europe for safe,
+            coordinated medical care abroad.
+          </p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card reveal delay-1">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+            </div>
+            <p class="review-text">
+              "Thank you for guiding me through the difficult process of
+              choosing the right clinic and specialist. I feel much more
+              confident now after having my back treatment done abroad."
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">P</div>
+              <div>
+                <div class="review-name">Pat</div>
+                <div class="review-country">
+                  🇬🇧 United Kingdom — Back Treatment
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal delay-2">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+            </div>
+            <p class="review-text">
+              "The team helped me navigate the entire process — from finding a
+              verified dental clinic in Hungary to arranging travel. The cost
+              savings were significant and the quality was excellent."
+            </p>
+            <div class="review-author">
+              <div
+                class="review-avatar"
+                style="background: linear-gradient(135deg, #2563eb, #1d4ed8)"
+              >
+                S
+              </div>
+              <div>
+                <div class="review-name">Sarah M.</div>
+                <div class="review-country">
+                  🇬🇧 United Kingdom — Dental Care
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal delay-3">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                />
+              </svg>
+            </div>
+            <p class="review-text">
+              "Professional, transparent, and genuinely caring. I was nervous
+              about seeking treatment abroad but the coordinators gave me
+              confidence every step of the way."
+            </p>
+            <div class="review-author">
+              <div
+                class="review-avatar"
+                style="background: linear-gradient(135deg, #7c3aed, #5b21b6)"
+              >
+                A
+              </div>
+              <div>
+                <div class="review-name">Ahmed K.</div>
+                <div class="review-country">🇦🇪 UAE — Orthopedic Surgery</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="trustpilot-note reveal">
+          <span class="tp-logo">Trustpilot</span>
+          <span
+            >Verified patient reviews — we never edit or filter feedback</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="section" id="safety">
+      <div class="section-inner">
+        <div class="safety-grid">
+          <div class="reveal-left">
+            <div class="section-label">Safety First</div>
+            <h2 class="section-title">Before You Travel,<br />Be Sure</h2>
+            <p class="section-subtitle" style="margin-bottom: 40px">
+              No rushed decisions. No hidden risks. No informal brokers. We help
+              you make safe, informed choices.
+            </p>
+            <div class="safety-checklist">
+              <div class="safety-item">
+                <div class="safety-check">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  >
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="safety-item-title">
+                    Second Opinions &amp; MDT Consultations
+                  </div>
+                  <div class="safety-item-desc">
+                    Explore alternative diagnoses and treatment paths before
+                    committing to any procedure.
+                  </div>
+                </div>
+              </div>
+              <div class="safety-item">
+                <div class="safety-check">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  >
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="safety-item-title">
+                    Clinic Accreditation Checks
+                  </div>
+                  <div class="safety-item-desc">
+                    Every recommended clinic is verified against international
+                    safety and quality standards.
+                  </div>
+                </div>
+              </div>
+              <div class="safety-item">
+                <div class="safety-check">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  >
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="safety-item-title">
+                    Insurance &amp; Aftercare Planning
+                  </div>
+                  <div class="safety-item-desc">
+                    Proper insurance review and recovery planning arranged
+                    before your departure.
+                  </div>
+                </div>
+              </div>
+              <div class="safety-item">
+                <div class="safety-check">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  >
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="safety-item-title">Human Coordinator, Always</div>
+                  <div class="safety-item-desc">
+                    AI tools assist, but every patient has a dedicated human
+                    medical coordinator from start to finish.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal-right">
+            <div class="safety-cta-box">
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 12px;
+                  margin-bottom: 20px;
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#feb204"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                  </svg>
+                </div>
+                <div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      letter-spacing: 0.08em;
+                      text-transform: uppercase;
+                      color: var(--gold);
+                      margin-bottom: 2px;
+                    "
+                  >
+                    London Based
+                  </div>
+                  <div style="font-size: 14px; color: rgba(255, 255, 255, 0.6)">
+                    20 N Audley St, W1K 6WE
+                  </div>
+                </div>
+              </div>
+              <h3>Ready to Start Your<br />Medical Journey?</h3>
+              <p>
+                Our team speaks English, Arabic, Polish, Spanish, German and
+                French. Get a free, no-obligation consultation with one of our
+                expert medical coordinators.
+              </p>
+              <a href="#contact" class="btn-white">
+                Book Free Consultation
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <div class="partners">
+                <span
+                  style="
+                    font-size: 12px;
+                    color: rgba(255, 255, 255, 0.35);
+                    font-weight: 500;
+                  "
+                  >Partners:</span
+                >
+                <span class="partner-tag">WhatClinicSafe</span>
+                <span class="partner-tag">Gallagher Insurance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-bg" id="contact">
+      <div class="section-inner">
+        <div
+          class="reveal"
+          style="text-align: center; max-width: 560px; margin: 0 auto"
+        >
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-title">Start Your Journey Today</h2>
+          <p class="section-subtitle">
+            Fill in the form and our medical coordinator will get back to you
+            within 24 hours.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div class="contact-info-head">
+              <h2 class="section-title" style="margin-bottom:12px">Get in Touch</h2>
+              <p class="section-subtitle">Free consultation. No commitment. Our coordinators respond within a few hours.</p>
+            </div>
+            <div class="contact-details">
+              <a href="https://maps.google.com/?q=20+N+Audley+St+London+W1K+6WE" target="_blank" class="contact-detail-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                  <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                <span>20 N Audley St, London W1K 6WE</span>
+              </a>
+              <a href="tel:+447493446264" class="contact-detail-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6z"/>
+                </svg>
+                <span>(+44) 74 934 46264</span>
+              </a>
+              <a href="https://wa.me/447493462642" target="_blank" class="contact-detail-row contact-whatsapp">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <span>WhatsApp us</span>
+              </a>
+            </div>
+            <div class="contact-langs">
+              <span class="contact-langs-label">We speak</span>
+              English, Arabic, Polish, Spanish, German, French
+            </div>
+          </div>
+          <div class="contact-form reveal-right">
+            <div class="contact-form-title">Send an Enquiry</div>
+            <div class="contact-form-sub">
+              Free, confidential, no commitment required.
+            </div>
+            <form onsubmit="handleSubmit(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>First Name *</label>
+                  <input type="text" placeholder="John" required />
+                </div>
+                <div class="form-group">
+                  <label>Last Name *</label>
+                  <input type="text" placeholder="Smith" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Email *</label>
+                  <input type="email" placeholder="john@email.com" required />
+                </div>
+                <div class="form-group">
+                  <label>Phone *</label>
+                  <input type="tel" placeholder="+44 ..." required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Treatment Needed *</label>
+                <select required>
+                  <option value="">Select treatment type...</option>
+                  <option>Orthopaedics / Spine</option>
+                  <option>Dental</option>
+                  <option>Cardiology</option>
+                  <option>Oncology</option>
+                  <option>Ophthalmology</option>
+                  <option>Cosmetic / Plastic Surgery</option>
+                  <option>Fertility / IVF</option>
+                  <option>General Surgery</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Additional Information</label>
+                <textarea
+                  placeholder="Tell us more about your condition, previous treatments, or any specific requirements..."
+                ></textarea>
+              </div>
+              <div class="form-check">
+                <input type="checkbox" id="terms" required />
+                <label for="terms"
+                  >I have read and agree to the
+                  <a href="#">Terms &amp; Conditions</a> and
+                  <a href="#">Privacy Policy</a>. I understand my data is
+                  handled confidentially.</label
+                >
+              </div>
+              <button class="btn-submit" type="submit" id="submitBtn">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+                Send Enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <img src="uploads/fly-logo.svg" alt="Medical Tourism Platform" class="footer-logo-img" />
+              <div class="footer-logo-text">Medical Tourism Platform</div>
+            </div>
+            <p class="footer-desc">
+              Independent medical coordination helping patients access safe,
+              verified healthcare globally. Official partner of
+              WhatClinicSafe.com.
+            </p>
+            <div class="footer-social">
+              <a
+                class="social-btn"
+                href="https://wa.me/447493462642"
+                title="WhatsApp"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-btn"
+                href="https://instagram.com/medicaltourismplatform"
+                title="Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="rgba(255,255,255,0.6)"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a
+                class="social-btn"
+                href="https://linkedin.com/company/medical-tourism-platform-com"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"
+                    stroke="rgba(255,255,255,0.6)"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(255,255,255,0.6)"
+                    fill="none"
+                    stroke-width="2"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-btn"
+                href="https://twitter.com/medtourplatform"
+                title="X (Twitter)"
+              >
+                <svg viewBox="0 0 24 24" fill="rgba(255,255,255,0.6)">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Services</div>
+            <div class="footer-col-links">
+              <a href="#">Clinic Verification</a>
+              <a href="#">Medical Coordination</a>
+              <a href="bespoke.html">Bespoke Selection</a>
+              <a href="#">Second Opinions</a>
+              <a href="#">Insurance Guidance</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Company</div>
+            <div class="footer-col-links">
+              <a href="about.html">About Us</a>
+              <a href="#">Doctors</a>
+              <a href="#">Careers</a>
+              <a href="https://www.whatclinicsafe.com/">WhatClinicSafe</a>
+              <a href="#">Guide to Safety</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-col-title">Contact</div>
+            <div class="footer-col-links">
+              <a href="#contact">Send Enquiry</a>
+              <a href="tel:+447493462642">(+44) 74 934 46264</a>
+              <a href="#">20 N Audley St, London</a>
+              <a href="https://wa.me/447493462642">WhatsApp Chat</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-copy">
+            © 2026 Medical Tourism Platform. All rights reserved.
+          </div>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookies</a>
+            <a href="#">Disclaimer</a>
+            <a href="#">Service Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
